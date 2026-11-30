@@ -47,7 +47,7 @@ Both suites show the same two approaches. Either a virtual authenticator inside 
 
 ## Setup
 
-You need **Node.js ≥ 22** and **Docker** with Docker Compose.
+You need **Node.js ≥ 26** and **Docker** with Docker Compose.
 
 ```bash
 # 1. Clone and install
