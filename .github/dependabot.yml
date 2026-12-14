@@ -1,0 +1,31 @@
+version: 2
+updates:
+  # One root lockfile covers all workspaces (server, client, e2e, e2e-vibium).
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    ignore:
+      # @types/node follows the Node major in engines (>=26); bump it together
+      # with the Node version, not on its own.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
+    groups:
+      # Browser and server halves of the WebAuthn ceremony must stay in step.
+      simplewebauthn:
+        patterns:
+          - '@simplewebauthn/*'
+      drizzle:
+        patterns:
+          - drizzle-orm
+          - drizzle-kit
+      fastify:
+        patterns:
+          - fastify
+          - '@fastify/*'
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
