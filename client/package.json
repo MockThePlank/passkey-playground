@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@simplewebauthn/browser": "^14.0.0"
+    "@simplewebauthn/browser": "^14.2.0"
   },
   "devDependencies": {
     "typescript": "^7.0.2",
