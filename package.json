@@ -24,7 +24,7 @@
     "db:down": "docker compose down"
   },
   "devDependencies": {
-    "concurrently": "^9.1.2",
+    "concurrently": "^10.1.0",
     "typescript": "^7.0.2"
   },
   "engines": {
