@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "postgres": "^4.0.0",
+    "postgres": "^4.3.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vibium": "^26.11.16"

@@ -19,7 +19,7 @@
     "drizzle-orm": "^0.45.4",
     "fastify": "^5.12.10",
     "pino-pretty": "^13.2.0",
-    "postgres": "^4.0.0"
+    "postgres": "^4.3.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
